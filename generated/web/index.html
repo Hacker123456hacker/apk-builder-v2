@@ -3,27 +3,155 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello Web</title>
+    <title>Flipkart Clone</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
-    <header>
-        <h1>Hello Web App</h1>
+    <header class="main-header">
+        <div class="container header-content">
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="logo">
+                <a href="#">Flipkart</a>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for products, brands and more">
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#"><i class="fas fa-shopping-cart"></i> Cart</a></li>
+                    <li><a href="#">Become a Seller</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-    <main>
-        <section class="hero">
-            <p id="message">Welcome to the Hello Web App!</p>
-            <button id="actionButton">Click Me</button>
+
+    <nav class="category-nav">
+        <div class="container">
+            <ul>
+                <li><a href="#">Electronics</a></li>
+                <li><a href="#">TVs & Appliances</a></li>
+                <li><a href="#">Men</a></li>
+                <li><a href="#">Women</a></li>
+                <li><a href="#">Baby & Kids</a></li>
+                <li><a href="#">Home & Furniture</a></li>
+                <li><a href="#">Sports, Books & More</a></li>
+                <li><a href="#">Flights</a></li>
+                <li><a href="#">Offer Zone</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="hero-banner">
+            <div class="container">
+                <img src="https://via.placeholder.com/1200x300/FFD700/FFFFFF?text=Great+Deals+on+Electronics" alt="Hero Banner">
+            </div>
         </section>
-        <section class="info">
-            <h2>About This App</h2>
-            <p>This is a simple, responsive static website demonstrating basic HTML, CSS, and JavaScript interactions.</p>
-            <p>It's designed to work seamlessly on various devices, from mobile phones to desktop computers.</p>
+
+        <section class="product-grid">
+            <div class="container">
+                <h2>Top Deals</h2>
+                <div class="products">
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/200x200/ADD8E6/000000?text=Smartphone" alt="Smartphone">
+                        <h3>Smartphone X</h3>
+                        <p class="price">₹12,999</p>
+                        <p class="description">Latest model with great features.</p>
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/200x200/ADD8E6/000000?text=Laptop" alt="Laptop">
+                        <h3>Laptop Pro</h3>
+                        <p class="price">₹45,999</p>
+                        <p class="description">Powerful performance for work and play.</p>
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/200x200/ADD8E6/000000?text=Headphones" alt="Headphones">
+                        <h3>Wireless Headphones</h3>
+                        <p class="price">₹1,999</p>
+                        <p class="description">Immersive sound experience.</p>
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/200x200/ADD8E6/000000?text=Smartwatch" alt="Smartwatch">
+                        <h3>Smartwatch Z</h3>
+                        <p class="price">₹4,499</p>
+                        <p class="description">Track your fitness and notifications.</p>
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/200x200/ADD8E6/000000?text=Tablet" alt="Tablet">
+                        <h3>Tablet Air</h3>
+                        <p class="price">₹18,999</p>
+                        <p class="description">Portable entertainment and productivity.</p>
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/200x200/ADD8E6/000000?text=Camera" alt="Camera">
+                        <h3>Digital Camera</h3>
+                        <p class="price">₹25,999</p>
+                        <p class="description">Capture stunning photos and videos.</p>
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
-    <footer>
-        <p>&copy; 2023 Hello Project</p>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h4>ABOUT</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Flipkart Stories</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>HELP</h4>
+                <ul>
+                    <li><a href="#">Payments</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Cancellation & Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>CONSUMER POLICY</h4>
+                <ul>
+                    <li><a href="#">Terms Of Use</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>MAIL US</h4>
+                <p>Flipkart Internet Private Limited,<br> Buildings Alyssa, Begonia & Clove Embassy Tech Village,<br> Outer Ring Road, Devarabeesanahalli Village,<br> Bengaluru, 560103, Karnataka, India</p>
+            </div>
+            <div class="footer-section">
+                <h4>REGISTERED OFFICE ADDRESS</h4>
+                <p>Flipkart Internet Private Limited,<br> Buildings Alyssa, Begonia & Clove Embassy Tech Village,<br> Outer Ring Road, Devarabeesanahalli Village,<br> Bengaluru, 560103, Karnataka, India<br> CIN : U51109KA2012PTC066107<br> Telephone: <a href="tel:044-45614700">044-45614700</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 Flipkart. All rights reserved.</p>
+                <div class="payment-methods">
+                    <img src="https://static-assets-web.flixcart.com/batman-returns/images/fk_editorial_images/promos/payments_62e316.png" alt="Payment Methods">
+                </div>
+            </div>
+        </div>
     </footer>
+
     <script src="app.js"></script>
 </body>
 </html>
